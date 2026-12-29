@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>BuildGo QA Backup</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#16273f;font:17px/1.65 system-ui,sans-serif}
+header,main,footer{max-width:820px;width:89%;margin:auto}
+header,footer{display:flex;gap:12px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:15px;padding:23px 0}
+header{border-bottom:1px solid #dae5f2}
+header a:first-child{display:flex;gap:11px;align-items:center;font-size:18px;font-weight:600;text-decoration:none}
+header a:first-child:before{content:"";border-radius:50%;width:18px;height:18px;border:2px solid #115fff;box-shadow:0 0 9px #24c2fc66}
+main{padding:clamp(30px,6vw,74px) 0 50px}
+h1,h2{font-weight:600;text-wrap:balance;line-height:1.18}
+h1{color:#124fde;font-size:clamp(34px,5.6vw,57px);letter-spacing:-.04em;margin:.4em 0}
+h2{font-size:23px;margin:1.65em 0 .5em}
+p{max-width:70ch;margin:.5em 0 .9em}a{color:#104eca;text-underline-offset:4px}a:hover{color:#006375}
+small,footer{color:#475d76}footer{border-top:1px solid #dae5f2}
+.lead{font-size:clamp(19px,2.8vw,22px);max-width:56ch}
+aside{border-left:3px solid #00aac8;padding:15px 20px;background:#f3f9ff;margin-top:32px}
+</style>
+</head>
+<body>
+<header><a href="./">BuildGo Lab</a><a href="privacy.html">Політика конфіденційності</a></header>
+<main>
+<small>BuildGo Lab · Внутрішній застосунок для Windows</small>
+<h1>BuildGo QA Backup</h1>
+<p class="lead">Зберігає зашифровані копії тестової CRM і бота BuildGo Lab у робочому Google Drive та перевіряє, чи можна з них відновити дані.</p>
+<h2>Як працює резервування</h2>
+<p>Застосунок шифрує архів на комп’ютері оператора. Після передавання в Google Drive він завантажує копію назад, порівнює її з оригіналом і перевіряє відновлення в ізольованому середовищі. У разі збою оператор отримує сповіщення.</p>
+<h2>Навіщо потрібен доступ до Google Drive</h2>
+<p>Застосунок звіряє адресу робочого акаунта й використовує дозвіл <code>drive.file</code> для створення та перевірки власних файлів. Ключ відновлення залишається окремо від хмарної копії.</p>
+<aside>Вхід через Google запускає оператор із застосунку на ПК. Цей сайт містить лише опис сервісу й <a href="privacy.html">політику конфіденційності</a>.</aside>
+</main>
+<footer><span>BuildGo Lab</span><a href="mailto:buildgo.lab@gmail.com">buildgo.lab@gmail.com</a></footer>
+</body>
+</html>
