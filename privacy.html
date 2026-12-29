@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Політика конфіденційності · BuildGo QA Backup</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#16273f;font:17px/1.65 system-ui,sans-serif}
+header,main,footer{max-width:820px;width:89%;margin:auto}
+header,footer{display:flex;gap:12px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:15px;padding:23px 0}
+header{border-bottom:1px solid #dae5f2}
+header a:first-child{display:flex;gap:11px;align-items:center;font-size:18px;font-weight:600;text-decoration:none}
+header a:first-child:before{content:"";border-radius:50%;width:18px;height:18px;border:2px solid #115fff;box-shadow:0 0 9px #24c2fc66}
+main{padding:clamp(30px,6vw,74px) 0 50px}
+h1,h2{font-weight:600;text-wrap:balance;line-height:1.18}
+h1{color:#124fde;font-size:clamp(34px,5.6vw,57px);letter-spacing:-.04em;margin:.4em 0}
+h2{font-size:23px;margin:1.65em 0 .5em}
+p{max-width:70ch;margin:.5em 0 .9em}a{color:#104eca;text-underline-offset:4px}a:hover{color:#006375}
+small,footer{color:#475d76}footer{border-top:1px solid #dae5f2}
+.lead{font-size:clamp(19px,2.8vw,22px);max-width:56ch}
+aside{border-left:3px solid #00aac8;padding:15px 20px;background:#f3f9ff;margin-top:32px}
+</style>
+</head>
+<body>
+<header><a href="./">BuildGo Lab</a><a href="./">На головну</a></header>
+<main>
+<small>BuildGo QA Backup · 29 грудня 2026 року</small>
+<h1>Політика конфіденційності</h1>
+<p class="lead">BuildGo Lab використовує BuildGo QA Backup для резервування власного тестового середовища. Застосунок працює на комп’ютері уповноваженого оператора.</p>
+<h2>Які дані обробляємо</h2>
+<p>Після входу через Google застосунок звіряє адресу електронної пошти з дозволеним робочим акаунтом. Для автоматичного доступу він зберігає облікові дані OAuth у зашифрованому вигляді в профілі Windows.</p>
+<p>Дозвіл <code>drive.file</code> дає змогу переглядати, створювати, змінювати й видаляти лише файли Google Drive, доступні цьому застосунку. BuildGo QA Backup створює власну папку та зашифровані архіви, перевіряє їхні назви, ідентифікатори, розміри, контрольні суми й параметри доступу. Для перевірки відновлення завантажує архів назад на ПК.</p>
+<h2>Зберігання та захист</h2>
+<p>Архів може містити код тестового середовища, заявки, історію тестових повідомлень, ідентифікатори Telegram і службові записи. Він шифрується на ПК до відправлення в Google Drive. Ключ відновлення зберігається окремо від хмарного архіву. Тимчасові файли перевірки видаляються після її завершення.</p>
+<p>Копії на ПК та в Google Drive зберігаються до видалення власником. Застосунок не видаляє попередні архіви автоматично. Локальні звіти про перевірки містять технічний результат і можуть містити ідентифікатор папки та контрольну суму архіву.</p>
+<h2>Кому передаються дані</h2>
+<p>Google виконує авторизацію і зберігає зашифровані файли. Healthchecks.io отримує сигнал успіху або збою та бачить IP-адресу й час запиту, щоб сповістити оператора. Застосунок не передає цьому сервісу архіви, дані Google Drive або ключі. Ми не продаємо дані й не використовуємо їх для реклами чи навчання моделей.</p>
+<p>Ці інформаційні сторінки розміщені на <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a>. На них немає форм входу чи власних засобів аналітики BuildGo.</p>
+<h2>Як відкликати доступ і видалити дані</h2>
+<p>Вимкніть завдання резервування у Windows і видаліть підключення BuildGo QA Backup у <a href="https://myaccount.google.com/connections">налаштуваннях акаунта Google</a>. Відкликання доступу залишає наявні копії на місці. Для їх видалення власник окремо видаляє файли з Google Drive, кошика та локального сховища, а також локальні дані авторизації.</p>
+<aside>Для запитів щодо доступу, виправлення чи видалення даних напишіть на <a href="mailto:buildgo.lab@gmail.com">buildgo.lab@gmail.com</a>. Не надсилайте секрети, архіви або ключі.</aside>
+</main>
+<footer><span>BuildGo Lab</span><a href="mailto:buildgo.lab@gmail.com">buildgo.lab@gmail.com</a></footer>
+</body>
+</html>
